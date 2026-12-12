@@ -22,10 +22,6 @@ st.write(
     "ROI masking, and the Probabilistic Hough Transform."
 )
 
-st.info(
-    "Best results come from forward-facing road footage with visible lane "
-    "markings. This is an educational prototype, not a driving-safety system."
-)
 
 uploaded_file = st.file_uploader(
     "Choose a road video",
@@ -38,7 +34,7 @@ if uploaded_file is not None:
     st.markdown("### Original video")
     st.video(video_bytes)
 
-    if st.button("🚗 Detect lanes", type="primary", use_container_width=True):
+    if st.button("Detect lanes", type="primary", use_container_width=True):
         with tempfile.TemporaryDirectory() as temp_dir:
             input_path = os.path.join(temp_dir, "input_video")
             output_path = os.path.join(temp_dir, "lanevision_output.mp4")
