@@ -43,4 +43,4 @@ The processed video is saved as `output/detected_lanes.mp4`.
 
 ## Limitations
 
-This is an educational classical-computer-vision prototype. The simple straight-line model may perform poorly on curved roads, poor lighting, worn or missing lane markings, occlusions, and unusual camera angles. It is not intended for autonomous-driving or safety-critical use.
+ The simple straight-line model may perform poorly on curved roads, poor lighting, worn or missing lane markings, occlusions, and unusual camera angles.
